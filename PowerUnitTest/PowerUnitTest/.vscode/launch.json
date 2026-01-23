@@ -3,6 +3,41 @@
   "configurations": [
     {
       "type": "java",
+      "name": "HocBongRunner",
+      "request": "launch",
+      "mainClass": "bai5.HocBongRunner",
+      "projectName": "PowerUnitTest_560c2d09"
+    },
+    {
+      "type": "java",
+      "name": "HinhChuNhatRunner",
+      "request": "launch",
+      "mainClass": "bai4.HinhChuNhatRunner",
+      "projectName": "PowerUnitTest_560c2d09"
+    },
+    {
+      "type": "java",
+      "name": "RadixRunner",
+      "request": "launch",
+      "mainClass": "bai3.RadixRunner",
+      "projectName": "PowerUnitTest_560c2d09"
+    },
+    {
+      "type": "java",
+      "name": "PolynomialRunner",
+      "request": "launch",
+      "mainClass": "bai2.PolynomialRunner",
+      "projectName": "PowerUnitTest_560c2d09"
+    },
+    {
+      "type": "java",
+      "name": "PowerRunner",
+      "request": "launch",
+      "mainClass": "bai1.PowerRunner",
+      "projectName": "PowerUnitTest_560c2d09"
+    },
+    {
+      "type": "java",
       "name": "App",
       "request": "launch",
       "mainClass": "App",
